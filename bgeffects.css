@@ -1,0 +1,47 @@
+.bg_anim
+{
+    width: 600px;
+    height: 400px;
+    animation-name: Animation1;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    border: 2px solid black;
+}
+
+@keyframes Animation1
+{
+    0% {background-color: red;}
+    15% {background-color: blue;}
+    30% {background-color: green;}
+    45% {background-color: yellow;}
+    60% {background-color: orange;}
+    75% {background-color: violet;}
+    100% {background-color: red;}
+    
+
+}
+
+.bg_gradient
+{
+    width: 600px;
+    height: 400px;
+    background: linear-gradient(to top right, red, orange, yellow, green, blue, indigo, violet);
+    border: 2px solid black;
+
+}
+
+.bg_image
+{
+    width: 600px;
+    height: 400px;
+    background-image: url("wbg.jpg");
+    background-size: cover;
+    background-position: center;
+    border: 2px solid black;
+ 
+}
+
+body
+{
+    background: radial-gradient( circle, black 0%, lightgray 25%, white 75%, rgb(0, 0, 0) 100%);
+}
